@@ -16,115 +16,93 @@
 <nav aria-label="Main"><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
 </div></header>
 <main id="main" class="wrap">
-
 <section class="hero legal-hero">
 <h1>Poker Flop Fury privacy policy</h1>
-<p>Effective date: December 29, 2026</p>
+<p>Effective date: 31 December 2026</p>
 </section>
-
-<section id="who">
 <h2>Who we are</h2>
-<p>This policy covers Poker Flop Fury, available through the Apple App Store on iOS and Google Play on Android, and this support website. The developer responsible for personal data is:</p>
-<dl class="contact">
-<dt>Developer</dt><dd>Yoav Reuveni</dd>
-<dt>Email</dt><dd><a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a></dd>
-</dl>
-</section>
-
-<section id="summary">
+<p>This policy covers Poker Flop Fury, available through the Apple App Store on iOS and Google Play on Android, and this support website. The developer responsible for personal data is Yoav Reuveni, <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a>.</p>
 <h2>In brief</h2>
-<p>Poker Flop Fury has no user accounts and no registration. We do not operate our own game servers, and you do not send us your progress. Battles are played offline against computer opponents. Depending on your store, Apple or Google handles in-app purchases, and Google AdMob provides optional rewarded ads. The game does not include a separate analytics or crash-reporting service from us.</p>
-</section>
-
-<section id="local">
+<p>There is no account and no registration. You can battle other people live through our game server, which runs on Cloudflare, or play offline against computer-controlled club characters. Live rivals is on by default and can be turned off in Menu, Settings. Some information, such as your nickname and player card, is sent to the server and shown to other players. Apple or Google handles in-app purchases, and Google AdMob provides optional rewarded ads. The game includes no separate analytics or crash-reporting service from us.</p>
 <h2>Information stored on your device</h2>
-<p>The game saves your progress on your device: your nickname (up to 12 characters), trophies, chips, gems, characters, settings, recent battles and records of your purchases. The nickname is free text; avoid using your full name or other personal information if you share duel codes.</p>
-<p>This information stays on your device until you choose Start over in Settings or delete the game. If you turn on device backups, they may include your game data under your backup provider's terms. We cannot access those backups.</p>
-<p>The game does not ask for access to your contacts, photos, camera, microphone or precise location.</p>
-</section>
-
-<section id="shared">
+<p>The game saves your nickname (up to 12 characters), trophies, chips, gems, characters, settings, recent battles, records of purchases and your block list. Up to 15 recent battles are kept. For a live battle this can include the other player&#x27;s nickname, the time, the score, both players&#x27; answers and response times. While a live result is pending, the game also keeps the battle&#x27;s ID and the other player&#x27;s card and ID. It also keeps the IDs of live battles it has already settled, without the 15-battle limit, so that a result is not counted twice. If a result can no longer be collected, for example after the server has deleted it, the unfinished record, including the other player&#x27;s card and ID, can stay on your device. Other players&#x27; phones can keep the same kind of information about you.</p>
+<p>For live play the game also creates a random live key, stored on the device separately from your progress. Start over does not remove or change it.</p>
+<p>If you turn on device backups, they may include game data under your backup provider&#x27;s terms. We cannot access those backups. The game does not ask for access to your contacts, photos, camera, microphone or precise location.</p>
+<p>Your nickname is free text. It is shown to other players and goes with your duel codes, so do not use your full name or other personal information.</p>
+<h2>Live battles</h2>
+<h3>When the game connects</h3>
+<p>With Live rivals on, the game connects after the introduction, even before your first live battle. It reconnects after many interruptions, but not after every one: for example, not after a ban, when an outdated version is refused, when the same ID connects elsewhere, or after online data is deleted.</p>
+<p>Turning Live rivals off closes the lobby and tables. The game can still contact the server to fetch the result of an unfinished live battle, or when you send a deletion request.</p>
+<h3>What your device sends</h3>
+<ul>
+<li>The live key and protocol information. The server derives a player ID from the key. Other players see the ID, not the key.</li>
+<li>Your player card: live game version, nickname (or your character&#x27;s name if the nickname is empty or rejected), character, card back, win effect, trophies, rating, number of battles and level.</li>
+<li>Lobby information: whether you are busy or searching, the kind of battle, search range, invitations and refusals, your current opponent&#x27;s ID and table names.</li>
+<li>Battle actions: readiness, answers, response times, use of Double, preset emotes or phrases, and signals that you left or gave up.</li>
+<li>Your block list (player IDs only), reports, result requests and regular signals that keep the connection open.</li>
+</ul>
+<p>There is no free-text chat. These live messages do not include your purchase records, gems, chip balance or advertising data.</p>
+<p>The server chooses each deal from a fixed pool of hands and decides the result of the battle.</p>
+<h3>What other people see</h3>
+<p>Real people are marked LIVE. Players in the same lobby (up to 100) receive your player ID, player card and lobby information. The &quot;Playing now&quot; list on the Friends page shows some of them. Your opponent receives your player card, sees when you have answered and whether you used Double, receives your answers and response times as each question closes, and receives your preset messages. Their device can save details of the battle.</p>
+<p>&quot;Mute rival&quot; only hides that player&#x27;s preset messages on your screen. It does not block them.</p>
+<h3>Storage and retention on our server</h3>
+<ul>
+<li><strong>Connections:</strong> the server keeps your player ID, last activity and lobby or table information while you are connected. Some of this is saved in storage so a connection can be restored. Silent connections are dropped.</li>
+<li><strong>Battles in progress:</strong> the server saves both player IDs and player cards, the deal, answers, points and timing until the battle is settled.</li>
+<li><strong>Results:</strong> a settled result is kept for 7 days, so that either player&#x27;s device can collect it. The record holds the battle ID, table name, both player IDs, the time and, for each player, the outcome and reason, points and information used for the reward limit. Once answers have been revealed, it can also hold the cards, both players&#x27; answers and response times. A battle that ends before that, or that the server cancels, can have none of these. For extra rivers played to break a tie, it keeps only each player&#x27;s time for a correct answer, or that there was none. It does not hold nicknames.</li>
+<li><strong>Reports:</strong> kept for 30 days.</li>
+<li><strong>Blocks:</strong> kept until removed.</li>
+<li><strong>Moderation decisions:</strong> kept until lifted.</li>
+</ul>
+<h3>Network addresses</h3>
+<p>Cloudflare receives your IP address and request information to carry the connection. Our server code reads the IP address to limit how often requests can be made. It keeps only a salted hash of it, in memory, and does not write it to storage.</p>
+<p>Cloudflare, as our hosting provider, also processes connection data, including your IP address, under its own privacy policy, in the United States and other countries.</p>
+<h2>Nicknames, reporting and blocking</h2>
+<p>Your device and our server check nicknames against word lists. The game does not accept a rejected nickname when you enter it. A saved or received nickname that fails the check is replaced with the character&#x27;s name or &quot;Player&quot;. A filter cannot catch everything.</p>
+<p><strong>Report.</strong> Choose ••• (&quot;Report or block&quot; the player) and pick Offensive name, Impersonation or Harassment. We store a report ID, your player ID, the reported player&#x27;s ID, the nickname shown, the reason and the time. There are limits on how many reports can be sent. We may hide a nickname or ban a player ID from live play.</p>
+<p>The developer reviews reports within 7 days. The reported player is not notified. Repeated or serious reports can lead to a ban from live play. If you were banned and believe this was a mistake, you can appeal by email to <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a>.</p>
+<p><strong>Block.</strong> A blocked player and you no longer see or play each other. Blocking during a battle gives up that battle. A block is tied to the player&#x27;s ID. It does not carry over if that player gets a new ID, for example after deleting online data, and it does not erase past battle logs. Your device keeps the blocked player&#x27;s ID and last shown name (up to 200 players); the server keeps your ID, the blocked ID and the time. Unblock in Menu, Settings, Blocked players.</p>
 <h2>Information you choose to share</h2>
 <ul>
-<li><strong>Duel codes.</strong> A duel code contains your nickname, the character you used, the information needed to recreate the hands, your answers and how long you took to answer. Anyone who receives the code can read this information. The code leaves your device only when you copy or send it yourself.</li>
-<li><strong>Daily puzzle results.</strong> If you share or copy a daily puzzle result, it contains the puzzle number, your score, your time and which answers were right. It does not contain your nickname. When your device's share sheet is used, it also attaches a link to lunastudio.games.</li>
+<li><strong>Duel codes</strong> contain a simplified form of your nickname (only unaccented Latin letters, digits, spaces and underscores; if nothing usable remains, it shows as &quot;Friend&quot;), your character, the information needed to recreate the hands, your answers, your response times rounded to 20 milliseconds and where you used Double. The nickname and character are the ones you have when the code is shown for sharing, which may differ from those you had when you played. The message shared with the code also includes your nickname as you wrote it. Anyone who receives the code can read it. It leaves your device only when you copy or send it.</li>
+<li><strong>Daily puzzle results</strong> contain the puzzle number, your score, time and which answers were right, without your nickname. When your device&#x27;s share sheet is used, a link to lunastudio.games is attached.</li>
 </ul>
-<p>You choose where to send this information. The app or service you use handles it under its own privacy terms. We do not receive these codes or results.</p>
-</section>
-
-<section id="purchases">
+<p>The app or service you use to share them handles them under its own terms. We do not receive these codes or results.</p>
 <h2>In-app purchases</h2>
-<p>In-app purchases are optional. On the App Store, Apple processes your payment under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. On Google Play, Google processes it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We never receive your payment card details.</p>
-<p>When the game starts with a connection, and when you buy or restore a purchase, it contacts Apple or Google to get product prices and to deliver or restore purchases, depending on your store. This can also happen before you make a purchase. The game keeps the product name, transaction number and date on your device to deliver each purchase only once. It does not send these records to us.</p>
-<p>Apple or Google may also collect information when you download, update or review the game. Depending on your store and privacy settings, we may receive aggregated reports and diagnostic reports.</p>
-</section>
-
-<section id="ads">
+<p>Purchases are optional. On the App Store, Apple processes your payment under <a href="https://www.apple.com/legal/privacy/">Apple&#x27;s privacy policy</a>. On Google Play, Google processes it under <a href="https://policies.google.com/privacy">Google&#x27;s privacy policy</a>. We never receive your payment card details.</p>
+<p>When the game starts with a connection, it contacts Apple or Google to get product prices and to check for purchases still to be delivered or refunded. This can happen before you buy anything. When you buy, it contacts the store to make and deliver the purchase, and Restore purchases asks the store for your earlier purchases. The store gives the game the product name, transaction number and date. The game keeps the transaction number on your device to deliver each purchase only once, and for some purchases it also keeps related details, such as times. It does not send these records to us.</p>
+<p>Apple or Google may also collect information when you download, install or review the game. Depending on your store and settings, we may receive aggregated and diagnostic reports.</p>
 <h2>Rewarded ads</h2>
-<p>The only ads in the game are optional rewarded video ads from Google AdMob. No ad starts by itself. A rewarded video loads only when you tap a button to watch one, and you receive the reward when you watch it to the end.</p>
-<p>When you request an ad, Google may receive technical information such as:</p>
-<ul>
-<li>your IP address, which can be used to estimate your approximate location;</li>
-<li>device or other identifiers available to the advertising service;</li>
-<li>your device type and operating system;</li>
-<li>interactions with the ad, such as viewing or tapping it;</li>
-<li>diagnostic information, such as crashes and performance of the advertising service.</li>
-</ul>
-<p>Google uses this information to deliver ads, measure their performance, limit repeated ads and prevent fraud. We request non-personalized ads. On iOS, the game does not ask for permission to track you across other companies' apps and websites through Apple's App Tracking Transparency prompt.</p>
-<p>Where the law requires consent, Google's consent form appears before the ad is requested. Opening Menu, Settings also asks Google whether you need to be offered advertising privacy options; no video ad is loaded by opening Settings. If those options apply to you, you can change them under Menu, Settings, Ad choices.</p>
-<p>Learn more about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a> and read <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-</section>
-
-<section id="support">
+<p>The only ads are optional rewarded video ads from Google AdMob. No ad starts by itself. A video loads only when you tap a button to watch one, and you receive the reward when you watch it to the end.</p>
+<p>When you request an ad, Google may receive your IP address (which can be used to estimate approximate location), device or other identifiers available to the advertising service, device type and operating system, interactions with the ad, and diagnostic information. Google uses it to deliver ads, measure performance, limit repeated ads and prevent fraud. We request non-personalized ads. On iOS, the game does not show Apple&#x27;s App Tracking Transparency prompt.</p>
+<p>Where the law requires consent, Google&#x27;s consent form appears before the ad is requested. Opening Menu, Settings also asks Google whether you need to be offered advertising privacy options; no video ad is loaded by this. If they apply to you, change them under Menu, Settings, Ad choices.</p>
+<p>Learn more about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a> and read <a href="https://policies.google.com/privacy">Google&#x27;s privacy policy</a>.</p>
 <h2>If you contact us</h2>
-<p>If you email us, we receive your email address and whatever you include in your message. We use it to answer you and to handle support or privacy requests. We delete support emails after 12 months at the latest, or sooner if you ask us to, unless the law requires us to keep them longer.</p>
-</section>
-
-<section id="website">
+<p>If you email us, we receive your email address and what you include. We use it to answer you and handle support or privacy requests. We delete support emails after 12 months at the latest, or sooner if you ask, unless the law requires longer.</p>
 <h2>This website</h2>
-<p>This is a static website. It does not set cookies, use analytics or show ads. Your browser requests pages directly from our hosting provider, which receives your IP address and basic request information and may keep logs to deliver and secure the website.</p>
-</section>
-
-<section id="legal">
+<p>This is a static website. It does not set cookies, use analytics or show ads. Our hosting provider receives your IP address and basic request information and may keep logs to deliver and secure the website.</p>
 <h2>Why information is processed and who receives it</h2>
-<p>Where the EU or UK General Data Protection Regulation (GDPR) applies, we rely on the following legal bases: providing the game and delivering purchases (performance of a contract); your consent where required for advertising-related processing; our legitimate interests in answering support requests, keeping the game secure and preventing fraud; and compliance with legal obligations.</p>
-<p>We do not sell personal information. Information may be processed by Apple and Google as described above, by the service you choose to share a duel code or result, by our email provider and by our website host. We may also disclose information we hold if the law requires it.</p>
-<p>Apple, Google and other providers may process information in countries other than the one where you live, including the United States. Their privacy policies describe the safeguards they use for international transfers. Apple and Google retain information they hold according to their own policies.</p>
-</section>
-
-<section id="rights">
+<p>Where the EU or UK GDPR applies, we rely on performance of a contract to provide the game and deliver purchases; your consent where required for advertising; our legitimate interests in answering support requests, keeping the game secure and preventing fraud; and compliance with legal obligations.</p>
+<p>Live play data, reports, blocks and moderation decisions are processed to provide the game and for safety and preventing abuse.</p>
+<p>We do not sell personal information. Information may be processed by Cloudflare to run live play, by other players as described above, by Apple and Google, by the service you use to share a code or result, by our email provider and by our website host. We may disclose information we hold if the law requires it.</p>
+<p>Providers may process information in countries other than yours, including the United States. Apple&#x27;s and Google&#x27;s privacy policies describe their transfer safeguards, and they keep information under their own policies. Cloudflare processes connection data under its own privacy policy and transfer safeguards.</p>
 <h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to access your personal information, receive a copy, correct it, delete it, restrict or object to its processing, and withdraw consent. You may also complain to the data protection authority where you live.</p>
-<p>In California and other US states with similar laws, you may have the right to know, correct or delete personal information and to opt out of the sale or sharing of personal information. We will not treat you differently for exercising these rights. In Israel, the Protection of Privacy Law gives you rights to review personal information held about you and to ask for correction.</p>
-<p>To make a request, email <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a>. We may ask for information needed to confirm that the request concerns emails you sent us. We respond within 30 days, or within the period required by applicable law. Unless you have contacted us, we do not hold information about you ourselves.</p>
-</section>
-
-<section id="deletion">
-<h2>Deleting your data</h2>
-<p>There is no account to delete. To erase your local progress, open Menu, Settings and tap Start over. This deletes your trophies, characters, chips and gems on that device, including purchased items. Only an active Bounty Pass and the frame from the opening pack can be restored afterward.</p>
-<p>On Android, you can also uninstall Poker Flop Fury. On iOS, touch and hold the Poker Flop Fury icon, choose Remove App, then Delete App. Choosing Offload App keeps the app's documents and data, so use Delete App if you want to remove them.</p>
-<p>Copies may remain in device backups until those backups are deleted or replaced. To delete support emails we hold, write to <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a>. For information held by Apple or Google, use their privacy controls or contact them directly.</p>
-</section>
-
-<section id="age">
+<p>Depending on where you live, you may have the right to access, receive a copy of, correct or delete your personal information, restrict or object to processing, and withdraw consent. You may complain to your data protection authority. In California and other US states with similar laws, you may have the right to know, correct or delete personal information and to opt out of its sale or sharing; we will not treat you differently for using these rights. In Israel, the Protection of Privacy Law gives you rights to review personal information held about you and to ask for correction.</p>
+<p>To make a request, email <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a>. We may ask for information needed to confirm that the request concerns you. We respond within 30 days, or within the period required by law.</p>
+<p>Because there is no account, you can delete your online data yourself with Delete online data in the game (Menu, Settings), which works without email. If you email us instead, include your nickname and any details that help us find the data linked to you.</p>
+<h2 id="deletion">Deleting your data</h2>
+<p><strong>Online data.</strong> Open Menu, Settings and tap Delete online data. This removes reports you submitted and blocks you made, clears the block list on your device, turns live play off and changes your live ID. A battle in progress is given up. The request needs a connection; if it is not confirmed, try again later.</p>
+<p>It does not remove your game progress, other players&#x27; reports or blocks, moderation decisions, settled results (which expire after 7 days) or battle logs on other players&#x27; devices.</p>
+<p><strong>Progress on your device.</strong> Menu, Settings, Start over erases your progress on that device, including trophies, characters, chips, gems and purchased items. Only an active Bounty Pass and the frame from the opening pack can be restored. On Android you can also uninstall the game. On iOS, choose Remove App, then Delete App (Offload App keeps the data). Device backups may keep copies.</p>
+<p>Start over and uninstalling do not send a deletion request to the server. Start over also clears the block list on your device, and the next live connection with the same ID replaces the server&#x27;s list with the empty one. Use Delete online data <strong>before</strong> uninstalling: if the live key is lost, the game can no longer delete the data linked to the old ID.</p>
+<p>For information held by Apple or Google, use their privacy controls or contact them.</p>
 <h2>Age and children</h2>
-<p>Poker Flop Fury is not directed at children. It contains simulated gambling with virtual chips and randomized virtual items, which have no cash value. Please check the age rating shown on the App Store or Google Play. If you believe a child has sent us personal information, contact us and we will delete it.</p>
-</section>
-
-<section id="changes">
+<p>Poker Flop Fury is not directed at children. Battles are free. The game includes virtual chips and randomized virtual items with no cash value. Live play lets people see and play each other, with nicknames and preset messages but no free-text chat. Check the age rating shown in the store. If you believe a child has sent us personal information, contact us and we will delete it. A parent or guardian can use Delete online data in the game (Menu, Settings), or contact us by email.</p>
 <h2>Changes to this policy</h2>
-<p>We may update this policy if the game or the way information is handled changes. The current version will always be on this page with its effective date.</p>
-</section>
-
-<section id="contact">
+<p>We may change this policy if the game or the way information is handled changes. The current version is on this page with its effective date.</p>
 <h2>Contact</h2>
-<p>For questions or requests about this policy, contact us:</p>
-<dl class="contact">
-<dt>Developer</dt><dd>Yoav Reuveni</dd>
-<dt>Email</dt><dd><a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a></dd>
-</dl>
-</section>
-
+<p>Yoav Reuveni, <a href="mailto:yoav@lunastudio.games">yoav@lunastudio.games</a></p>
 </main>
 <footer><div class="wrap">
 <nav aria-label="Footer"><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="index.html#contact">Contact</a></nav>
